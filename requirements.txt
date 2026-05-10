@@ -1,0 +1,10 @@
+ollama
+edge-tts
+openai-whisper
+pygame
+python-dotenv
+asyncio
+sounddevice
+scipy
+numpy
+Pillow
